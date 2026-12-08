@@ -123,12 +123,11 @@ footer {
 </section>
 
 <section id="departamentos">
-  <h2>✧ Departamentos ✧</h2>
-  <div class="card">📸 Fotografía</div>
-  <div class="card">🎨 Diseño y creatividad</div>
-  <div class="card">✍️ Redacción</div>
-  <div class="card">🎉 Organización de eventos</div>
-  <div class="card">📚 Archivo y documentación</div>
+  <h2>✧ Casas ✧</h2>
+  <div class="card"> Slythrerij</div>
+  <div class="card"> Ravenclaw</div>
+  <div class="card"> Hufflepuff</div>
+  <div class="card"> Gryffindor</div>
 </section>
 
 <section id="galeria">
@@ -136,8 +135,8 @@ footer {
   <div class="card">📷 Próximamente: fotografías de HETNE.</div>
 </section>
 
-<section id="noticias">
-  <h2>✧ Noticias y anuncios ✧</h2>
+<section id="Actividades grupales">
+  <h2>✧ Actividades ✧</h2>
   <div class="card">
     ¡Bienvenidos al anuario escolar de HETNE!
   </div>
